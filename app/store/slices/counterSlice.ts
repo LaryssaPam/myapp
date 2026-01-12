@@ -1,7 +1,10 @@
-// initialisation du réduseur compteur
+import { createSlice } from '@reduxjs/toolkit'
 
+// initialisation du réduseur compteur
 const initialState = {
     value : 0,
 }
 // création du réducteur compteur (counter reduser)
-export const counterSlice =
+export const counterSlice = createSlice = ({
+
+})
