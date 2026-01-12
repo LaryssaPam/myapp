@@ -5,6 +5,13 @@ const initialState = {
     value : 0,
 }
 // création du réducteur compteur (counter reduser)
-export const counterSlice = createSlice = ({
+export const counterSlice = createSlice({
+    name: 'counter',
+    initialState,
+    reducers: {
+        increment: () => {
+        }
+    }
+            
 
 })
