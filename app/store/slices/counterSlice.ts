@@ -1,4 +1,4 @@
-import { createSlice } from '@reduxjs/toolkit'
+import { createSlice } from '@reduxjs/toolkit';
 
 // initialisation du réduseur compteur
 const initialState = {
@@ -10,8 +10,15 @@ export const counterSlice = createSlice({
     initialState,
     reducers: {
         increment: () => {
-        }
-    }
+        },
+        decrement: ()=>{
+
+    },
+    },
+    
             
 
 })
+// décrémentation 
+export const {increment, decrement} = counterSlice.actions ;
+export default counterSlice.reducer ;
